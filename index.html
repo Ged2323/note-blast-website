@@ -33,9 +33,26 @@
       color: #a8b2d8;
     }
 
-    .badge {
+    .badges {
       margin-top: 32px;
-      display: inline-block;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .badges .label {
+      font-size: 0.8rem;
+      color: #a8b2d8;
+      text-align: center;
+    }
+
+    .badge-group {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
     }
 
     .badge img {
@@ -105,10 +122,19 @@
 <header>
   <h1>Note Blast</h1>
   <p class="tagline">Learn guitar notes on the staff — the fun way.</p>
-  <div class="badge">
-    <a href="https://apps.apple.com/app/id6741765654" target="_blank">
-      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" />
-    </a>
+  <div class="badges">
+    <div class="badge-group">
+      <span class="label">Lite (Free)</span>
+      <a class="badge" href="https://apps.apple.com/app/note-blast-lite/id954161497" target="_blank">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Note Blast Lite" />
+      </a>
+    </div>
+    <div class="badge-group">
+      <span class="label">Full Version</span>
+      <a class="badge" href="https://apps.apple.com/app/guitar-note-blast/id949445911" target="_blank">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Guitar Note Blast" />
+      </a>
+    </div>
   </div>
 </header>
 
